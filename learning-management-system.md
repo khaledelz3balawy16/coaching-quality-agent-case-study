@@ -82,6 +82,6 @@ No learner or staff records, no client data, no source code, and no screenshots 
 
 ---
 
-Other case studies from the same work: [the coaching-quality agent](README.md) and [the safeguarding case system](safeguarding-case-management.md), and [the Microsoft Graph integration layer](microsoft-graph-integrations.md).
+Other case studies from the same work: [the coaching-quality agent](README.md), [the safeguarding case system](safeguarding-case-management.md), [the Microsoft Graph integration layer](microsoft-graph-integrations.md), [Khalido](khalido.md), [the client progress dashboard](client-progress-dashboard.md) and [the operations workspace](operations-dashboards.md).
 
 **Khaled Ashraf** · [LinkedIn](https://www.linkedin.com/in/khaled-ashraf16) · kkhaledaashraf16@gmail.com
