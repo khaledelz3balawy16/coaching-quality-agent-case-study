@@ -54,3 +54,12 @@
 ## Portfolio
 
 - [my-cv](https://github.com/khaledelz3balawy16/my-cv): CV and certificates.
+
+## Case studies
+
+- [Learning management system](learning-management-system.md): Tracks the learner journey from enrolment through courses, materials, sessions, and progress.
+- [Safeguarding case system](safeguarding-case-management.md): Case tracking with evidence, working-time deadlines, escalations, and human-led decisions.
+- [Microsoft Graph integration layer](microsoft-graph-integrations.md): Shared Microsoft 365 sync for meetings, recordings, files, and notifications.
+- [Khalido](khalido.md): Staff time tracking for shifts, breaks, overtime, leave, and tasks.
+- [Client progress dashboard](client-progress-dashboard.md): A client view of course progress, achievements, certificates, and work application.
+- [Operations workspace](operations-dashboards.md): Role-based dashboards and action queues over shared records.
