@@ -84,6 +84,6 @@ No tenant details, no credentials, no learner or staff records, no transcripts, 
 
 ---
 
-Other case studies from the same work: [the coaching-quality agent](README.md), [the learning management system](learning-management-system.md) and [the safeguarding case system](safeguarding-case-management.md).
+Other case studies from the same work: [the coaching-quality agent](README.md), [the learning management system](learning-management-system.md), [the safeguarding case system](safeguarding-case-management.md), [Khalido](khalido.md), [the client progress dashboard](client-progress-dashboard.md) and [the operations workspace](operations-dashboards.md).
 
 **Khaled Ashraf** · [LinkedIn](https://www.linkedin.com/in/khaled-ashraf16) · kkhaledaashraf16@gmail.com
