@@ -64,10 +64,6 @@ The shape here is not specific to education: a recurring, long, unstructured rec
 
 No client data, no transcripts, no learner or staff records, no source code, and no screenshots of live systems. This is a written account of how the system was designed and why, published by the engineer who built it.
 
+Other case studies from the same work: [the learning management system](learning-management-system.md), [the safeguarding case system](safeguarding-case-management.md), [the Microsoft Graph integration layer](microsoft-graph-integrations.md), [Khalido](khalido.md), [the client progress dashboard](client-progress-dashboard.md) and [the operations workspace](operations-dashboards.md).
+
 **Khaled Ashraf** — [LinkedIn](https://www.linkedin.com/in/khaled-ashraf16) · kkhaledaashraf16@gmail.com
-
-## More case studies
-
-- [Learning management system](learning-management-system.md)
-- [Safeguarding case management](safeguarding-case-management.md)
-- [Microsoft Graph integrations](microsoft-graph-integrations.md)
